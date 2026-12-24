@@ -1,4 +1,8 @@
-## 3.0.1 (unreleased)
+## 3.1.0 (unreleased)
+
+### Features
+
+* `CameraDesktopSettings(squareSize: 480)` takes square pictures and recordings: the center of each frame, scaled to that size. `squareOverlay` draws a picture over them, for example to give a video message a round shape, or as a watermark. The preview and image stream keep the whole frame. Off by default.
 
 ### Fixes
 
